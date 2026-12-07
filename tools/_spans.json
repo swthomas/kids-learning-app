@@ -1,0 +1,113 @@
+{
+ "RP": {
+  "Listening Meadow (step-down)": [
+   "RP01",
+   "RP11",
+   11
+  ]
+ },
+ "R": {
+  "Lantern Village (all 26 letters first)": [
+   "R001",
+   "R026",
+   26
+  ],
+  "Blending Bridge": [
+   "R027",
+   "R040",
+   14
+  ],
+  "Lantern Hill (short-vowel CVC with the rest of the letters)": [
+   "R041",
+   "R068",
+   28
+  ],
+  "Word Family Woods": [
+   "R069",
+   "R082",
+   14
+  ],
+  "Shell Shore (doubled letters and digraphs)": [
+   "R083",
+   "R096",
+   14
+  ],
+  "Blend Bay (consonant blends and -es)": [
+   "R097",
+   "R110",
+   14
+  ],
+  "Silent-e Summit": [
+   "R111",
+   "R122",
+   12
+  ],
+  "Vowel-Team Valley (planned stop for age 6)": [
+   "R123",
+   "R135",
+   13
+  ],
+  "Bonus (optional, after the Valley)": [
+   "R136",
+   "R137",
+   2
+  ]
+ },
+ "M": {
+  "Numeral Hills (numerals 0\u201310 matched to quantities)": [
+   "M001",
+   "M016",
+   16
+  ],
+  "Count Trail (one-to-one counting and comparing)": [
+   "M017",
+   "M026",
+   10
+  ],
+  "Teen Town (counting and numerals to 20)": [
+   "M027",
+   "M036",
+   10
+  ],
+  "Ten-Frame Orchard (subitizing and number partners)": [
+   "M037",
+   "M049",
+   13
+  ],
+  "Join Junction (addition within 5)": [
+   "M050",
+   "M057",
+   8
+  ],
+  "Take-Away Trail (subtraction within 5)": [
+   "M058",
+   "M064",
+   7
+  ],
+  "Add Summit (addition within 10)": [
+   "M065",
+   "M073",
+   9
+  ],
+  "Subtraction Cove (subtraction within 10)": [
+   "M074",
+   "M081",
+   8
+  ],
+  "Missing-Piece Mountain (missing-part problems)": [
+   "M082",
+   "M086",
+   5
+  ],
+  "Story Meadow (voice-read story problems)": [
+   "M087",
+   "M093",
+   7
+  ],
+  "Quickdraw Camp (fact fluency, last)": [
+   "M094",
+   "M102",
+   9
+  ]
+ }
+}
